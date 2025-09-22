@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ABYSS — A Descent into Shadows</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'EB Garamond', serif;
+      background-color: #0a0a0a;
+      color: #d8d8d8;
+      line-height: 1.8;
+    }
+
+    header, section, footer {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    header {
+      text-align: center;
+      padding-top: 100px;
+      padding-bottom: 100px;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #e0e0e0;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      border-left: 5px solid #444;
+      padding-left: 15px;
+      color: #bbb;
+      margin-top: 60px;
+      font-size: 1.8em;
+    }
+
+    nav {
+      background-color: #111;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      text-align: center;
+      box-shadow: 0 2px 4px #000;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .section {
+      padding: 60px 0;
+      border-bottom: 1px solid #222;
+    }
+
+    .sponsor {
+      background: #111;
+      padding: 20px;
+      margin: 40px 0;
+      border: 1px solid #333;
+      text-align: center;
+      color: #888;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input, textarea {
+      background-color: #1a1a1a;
+      border: 1px solid #333;
+      padding: 12px;
+      margin: 10px 0;
+      color: #eee;
+      font-size: 1em;
+    }
+
+    button {
+      background-color: #222;
+      color: #ccc;
+      border: 1px solid #444;
+      padding: 12px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #333;
+    }
+
+    footer {
+      text-align: center;
+      color: #666;
+      padding-bottom: 40px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#lore">The Abyss</a>
+    <a href="#features">What Lurks Below</a>
+    <a href="#creators">The Makers</a>
+    <a href="#community">Join Us</a>
+    <a href="#contact">Send Word</a>
+    <a href="#sponsors">For the Brave</a>
+  </nav>
+
+  <header id="home">
+    <h1>ABYSS</h1>
+    <p><em>A descent into shadow, silence, and the unknown.</em></p>
+  </header>
+
+  <section class="section" id="lore">
+    <h2>The Abyss</h2>
+    <p>
+      Beneath the surface of the world lies a forgotten kingdom, swallowed by darkness and sealed from light. Once thriving with sentient beings and ancient power, the Abyss now echoes only with whispers, remnants, and shadows of what came before.
+    </p>
+    <p>
+      You are a nameless wanderer, called by something older than time. Venture into the depths. Discover lost cities, broken gods, and the echoes of a civilization consumed by its own hunger.
+    </p>
+  </section>
+
+  <section class="section" id="features">
+    <h2>What Lurks Below</h2>
+    <ul>
+      <li><strong>⚔️ Precision Combat:</strong> Every strike, every dodge — deliberate and deadly.</li>
+      <li><strong>🧭 Open-Ended Exploration:</strong> Choose your path. Find secrets. Or get lost forever.</li>
+      <li><strong>🕯️ Permanent Death Mode:</strong> For those who truly seek the abyss.</li>
+      <li><strong>👁️ Ancient Powers:</strong> Unearth relics, abilities, and forbidden magics.</li>
+      <li><strong>🐛 Unknowable Enemies:</strong> Crawl, scuttle, stalk. The Abyss watches back.</li>
+    </ul>
+  </section>
+
+  <section class="section" id="creators">
+    <h2>The Makers</h2>
+    <p>
+      Created by <strong>Alish & Aayush</strong>, two friends bound by a love for games that speak without words. What began as sketches in notebooks became a journey into code, pixels, and obsession.
+    </p>
+    <p>
+      Every sound, shadow, and silence in Abyss was carefully shaped to bring the player deeper into the dark.
+    </p>
+  </section>
+
+  <section class="section" id="community">
+    <h2>Join Us</h2>
+    <p>
+      The Abyss grows stronger with every soul that enters. Connect with others who’ve heard the call:
+    </p>
+    <ul>
+      <li>Join the discussion on <strong>Discord</strong></li>
+      <li>Follow whispers on <strong>Reddit</strong></li>
+      <li>Write theories in the <strong>Community Forums</strong></li>
+    </ul>
+    <p>
+      Soon, the Abyss will open...
+    </p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Send Word</h2>
+    <p>If you’ve seen something, felt something, or simply want to reach the creators, speak here:</p>
+    <form action="https://formsubmit.co/cujohere@gmail.com" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send into the Abyss</button>
+    </form>
+  </section>
+
+  <section class="section" id="sponsors">
+    <h2>For the Brave</h2>
+    <div class="sponsor">
+      <p>This space is reserved for those bold enough to sponsor the void.</p>
+      <p>Contact us to discuss partnerships, ads, or collaborations.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ABYSS — Created by Alish & Aayush. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
